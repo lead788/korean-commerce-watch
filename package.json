@@ -1,0 +1,52 @@
+{
+  "name": "korean-commerce-watch",
+  "version": "1.0.0",
+  "description": "상품 페이지 가격을 이전 값과 비교하고 키워드의 검색 상위 노출을 확인하는 Node.js 라이브러리 | Compare a product page price with the previous value and check the top search results for a keyword. | watchPrice(), checkNaverRank() | APICK REST API client",
+  "keywords": [
+    "korean",
+    "korea",
+    "price-watch",
+    "price-monitor",
+    "search-rank",
+    "가격변동",
+    "가격감지",
+    "검색순위",
+    "순위확인",
+    "커머스",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/price_watch?utm_source=npm&utm_medium=lib&utm_campaign=korean-commerce-watch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-commerce-watch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-commerce-watch/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
